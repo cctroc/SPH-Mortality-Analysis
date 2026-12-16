@@ -1,0 +1,495 @@
+---
+title: "Mortality Ananlysis on ESRD Patients from 2019 to June 2025-06"
+output: 
+  flexdashboard::flex_dashboard:
+  orientation: columns
+  source_code: embed
+  
+runtime: shiny
+---
+
+```{r setup, include=FALSE}
+library(tidyverse)
+library(eeptools)
+library(DT)
+library(ggplot2)
+library(fontawesome)
+
+#setwd("C:/Users/cctro/OneDrive/Desktop/Survival Analysis/SPH Survival #Study/SPH Survival Study(2019_202306)")
+
+#tempdir()
+#dir.create(tempdir())
+
+#df <- read.csv("C:/Users/cctro/OneDrive/Desktop/R scripts/Recode #Mortality Analysis2018_2023.csv")
+
+df <- read.csv("C:/Users/cctro/OneDrive/Desktop/Survival Analysis/SPH Survival Mortality Study(Default)/SPH Survival Study(2019_202506)/Recode Mortality Analysis2019_202506.csv")
+
+#View(df)
+
+
+df <- df %>% 
+  mutate(birthday=as.Date(df$Birthday, format("%m/%d/%Y"))) 
+  
+
+df$age <- age_calc(df$birthday, enddate = Sys.Date(), 
+                   units = 'years', precise=TRUE)
+  
+#View(df)
+
+
+colnames(df)[sapply(df, class)=="character"]
+colnames(df)[sapply(df, class)== "integer"]
+
+df_demographic <- df %>% 
+  select("Year", "Name", "Count", "ACS", "PAOD", "Infection", "GIB", 
+         "Malignancy", "Neuro", "DNR", "Unknown", "age", "Diabetes",
+         "birthday", "Sex", "VA", "CauseOfDeath")
+
+
+df_cardiovascular <- df_demographic %>% 
+  select(Year, ACS, PAOD) %>% 
+  pivot_longer(cols = c("ACS", "PAOD"), 
+               names_to = "measures", values_to = "values")
+
+
+temp_df <- df_demographic %>% 
+  select(Year, Count, age, VA, Diabetes) %>% 
+  drop_na(Year, age, VA, Diabetes) %>% 
+  group_by(Year, Diabetes) %>% 
+  summarise(age_mean = mean(age))
+
+
+df_grby_factors <- df %>% 
+  #filter(df$Year==2020) %>% 
+  select("Year", "Name", "Count", "ACS", "PAOD", "Infection", "GIB", 
+         "Malignancy", "Neuro", "DNR", "Unknown" ) %>% 
+  group_by(df$Year) %>% 
+  summarise(ACS_num = sum(ACS !=0),
+            PAOD_num = sum(PAOD !=0),
+            INF_num = sum(Infection !=0),
+            GIB_num = sum(GIB !=0),
+            MALIG_num = sum(Malignancy !=0),
+            NEURO_num = sum(Neuro !=0),
+            DNR_num = sum(DNR !=0),
+            UNKNOWN_num = sum(Unknown !=0)) %>% 
+  mutate(total_cases= c(294, 301, 297, 292, 272, 272, 269))  # Patient number in each year
+
+#View(df_cardiovascular)
+
+df_factors <- df %>% 
+  select("Year", "Name", "Count", "CV", "ACS", "PAOD", "Infection", "GIB", 
+         "Malignancy", "Neuro", "DNR", "Unknown", "CauseOfDeath")
+
+df_factors2 <- df %>% 
+  select("Year", "Name", "Count", "CV", "ACS", "PAOD", "Infection", "GIB", 
+         "Malignancy", "Neuro", "DNR", "Unknown")
+
+df.count.grby.factors.analysis <- df %>% 
+  select("Year", "Name", "Count", "ACS", "PAOD", "Infection", "GIB", 
+         "Malignancy", "Neuro", "DNR", "Unknown", "CauseOfDeath" ) %>%
+  group_by(Year) %>% 
+  summarise(ACS_cases= sum(ACS),
+            PAOD_cases = sum(PAOD),
+            INF_cases = sum(Infection),
+            GIB_cases = sum(GIB),
+            MALIG_cases = sum(Malignancy),
+            NEURO_cases = sum(Neuro),
+            DNR_cases = sum(DNR),
+            UNKNOWN_cases = sum(Unknown)) %>% 
+  mutate(death_yr_cases = c(19, 27, 21, 24, 28, 25, 17)) %>% 
+  mutate(total_cases= c(256, 254, 252, 254, 252, 271, 272)) %>% 
+  mutate(mortality_rate= c(7.4, 10.6, 8.3, 9.4, 11.1, 9.2, 6.3))
+
+        
+startData <- df_factors2
+
+updateData <- reactive(
+ startData %>% group_by(!!! rlang::syms(input$GB)) %>% 
+          summarise_if(is.numeric, sum, na.rm=TRUE)
+ )
+
+
+
+```
+# <font size=4><span style="color: white">**Storyboard**</span></font>
+
+Today: `r Sys.Date()`
+
+***
+<font size= 4><span style="color:blue">We collected 5 years from 2019 to 202506 expired ESRD patients, and analysed
+the causes of death and their <font size= 4><span style="color:red"> **controllable** </span></font>and uncontrollable factors for room of 
+improvement.</font></span>
+
+
+## Column {data-width=750}
+-------------------------------------------------
+
+### 
+
+```{r}
+renderDT({
+datatable(
+  df_factors, extensions = 'Buttons', options = list(
+    dom = 'Blfrtip',
+    buttons = c('copy', 'csv', 'excel', 'pdf', 'print'),
+    lengthMenu = list(c(10,25,50, -1), c(10,25,50,"All"))
+  ))
+})
+```
+
+# <font size=4><span style="color: white">**Demographic Analysis**</span></font>
+
+## column {data-width=550 , data_height=1500}
+---------------------------------------------------------
+```{r}
+renderPlot({
+df.count.grby.factors.analysis %>% 
+  ggplot(aes(x=Year, y=mortality_rate)) +
+  #geom_point(aes(size= c(294, 301, 297, 292, 274)),  color= "brown" ) +
+    geom_point(shape=21, colour = "blue", fill = "skyblue", size = 3, stroke = 3)+
+    scale_y_continuous(breaks = seq(0, 12.0, 0.5)) +
+    ggtitle("Mortality Rate by Year") +
+    labs(y="Mortality Rate") +
+      theme(axis.text.x = element_text(size = 14),
+            axis.text.y = element_text(size = 14),
+            axis.title = element_text(size = 16),
+            legend.text = element_text(size = 12),
+            plot.title = element_text(size=16, face="bold", hjust = 0.5))
+})
+```
+
+```{r}
+renderPlot({
+df_demographic %>% 
+  ggplot(aes(x=as.factor(Year), y=age, color=Sex)) +
+  geom_boxplot() +
+  ggtitle("Boxplot of Patient Age by Year Colored by Sex") +
+  labs(y="Patient Age") +
+    theme(axis.text.x = element_text(size = 14),
+          axis.text.y = element_text(size = 14),
+          axis.title = element_text(size = 16),
+          legend.text = element_text(size = 12),
+          plot.title = element_text(size=16, face="bold", hjust = 0.5))+
+    theme(legend.position = "top", legend.box = "horizontal")
+})
+```
+
+## column {data-width=450}
+---------------------------------------------------------
+
+### <font size="4"><span style="color: red">Vascular Access in expired patients by years</span></font> 
+```{r}
+renderPlot({
+df_demographic %>% 
+  ggplot(aes(x=Year, fill=VA)) +
+  geom_bar() +
+  #ggtitle("Bar chart of expired patients by Year Colored by VA") +
+  labs(y="Vascular access types") +
+  theme(axis.text.x = element_text(size = 14),
+        axis.text.y = element_text(size = 14),
+        axis.title = element_text(size = 16),
+        legend.text = element_text(size = 14),
+        plot.title = element_text(size=16, face="bold", hjust = 0.5))+
+  theme(legend.position = "top", legend.box = "horizontal")
+})
+```
+
+### 
+```{r}
+renderPlot({
+  df_demographic %>%  
+  ggplot(aes(x=Year, fill=Diabetes)) +
+  geom_bar() +
+  ggtitle("Bar chart of expired patients by Year by Diabetes") +
+  labs(y="Diabetes Count") +
+  theme(axis.text.x = element_text(size = 14),
+        axis.text.y = element_text(size = 14),
+        axis.title = element_text(size = 16),
+        legend.text = element_text(size = 14),
+        plot.title = element_text(size=16, face="bold", hjust = 0.5))+
+  theme(legend.position = "top", legend.box = "horizontal")
+  
+})
+```
+
+# <font size=4><span style="color: white">**Exploratory Database Analysis**</span></font>
+
+## column {.sidebar}
+-----------------------------------------------------------------------
+
+```{r}
+selectInput(inputId = "GB", label="Group By", choices= names(startData))
+ selectInput(inputId = "Metric", label="Metric", choices=names(select_if(startData, is.numeric)))
+```
+
+## Column {data-width=600, .tabset}
+
+### Plot_Case counts
+```{r}
+renderPlot({
+  updateData() %>% 
+    ggplot(aes(x=!! rlang::sym(input$GB), y=!! rlang::sym(input$Metric),
+               fill=!! rlang::sym(input$GB))) +
+    geom_col() +
+    scale_y_continuous(breaks = seq(0,30,2)) +
+    scale_x_continuous(breaks = seq(0,2,1)) +
+    theme(axis.text.x=element_text(angle=55, hjust=1.0, vjust=1.0, size = 16),
+          axis.text.y=element_text(size = 16),
+          axis.title = element_text(size = 20, face = "bold"),
+          legend.text = element_text(size = 16),
+          legend.title = element_text(size = 16))
+          
+})
+```
+
+# <font size=4><span style="color: white">**Details**</span></font>
+```{r}
+df_acs <- df %>% 
+  select(Year, Count, ACS, PAOD, DNR, Remarks) %>% 
+  filter(df$ACS != 0)
+
+df_inf <- df %>% 
+  select(Year, Count, Infection, DNR, Remarks) %>% 
+  filter(df$Infection != 0)
+
+df_bleeding <- df %>% 
+  select(Year, Count, GIB, DNR, Remarks) %>% 
+  filter(df$GIB != 0)
+
+df_neuro <- df %>% 
+  select(Year, Count, Neuro, DNR, Remarks) %>% 
+  filter(df$Neuro != 0)
+
+df_malign <- df %>% 
+  select(Year, Count, Malignancy, DNR, Remarks) %>% 
+  filter(df$Malignancy != 0)
+
+df_unknown <- df %>% 
+  select(Year, Count, Unknown, DNR, Remarks) %>% 
+  filter(df$Unknown != 0)
+
+
+```
+
+## column {data-width=650, .tabset}
+-----------------------------------------------------------
+
+### **ACS and PAOD**
+  
+```{r}
+renderDT({
+datatable(
+  df_acs, extensions = 'Buttons', options = list(
+    dom = 'Blfrtip',
+    buttons = c('copy', 'csv', 'excel', 'pdf', 'print'),
+    lengthMenu = list(c(10,25,50, -1), c(10,25,50,"All"))
+  ))
+})
+```
+
+
+### <span style="color:red">Action (CV)</span>
+
+<h3><span style="color:red">**Cardiovascular Death**</span></h3>
+* <font size= 4><span style="color: black">STEMI, NTSTEMI</span></font> 
+* <font size= 4><span style="color: black">Critical AS</span></font>
+* <font size= 4><span style="color: black">Cardiomyopathy with CHF</span></font>
+* <font size= 4><span style="color: black">Endocarditis with vegetation</span></font>
+* <font size= 4><span style="color: black">Pyropericardium</span></font>
+
+<h3><span style="color:blue">**Cardiovascular Action**</span></h3>
+
+1. <font size="4"><span style="color: brown">Setting up a channel in Line sharing information  among cardiologist and nephrologist for patient care</span></font><br>
+![CV_Nephro Line](C://Users//cctro/OneDrive//桌面//R scripts//SPH Survival Study(2019_202306)//Pictures//575A1B5B-C210-4762-A1FD-2DD3189BAC25.png)
+2. <font size="4"><span style="color: brown">Referring patients with PAOD for pre-emptive care as earlier as possible</span></font>"
+3. <font size="4"><span style="color: brown">Early survey and intervention in those high risk ESRD patients</span></font>:
+    - <font size="4"><span style="color: black">DM with severe PAOD</span></font> 
+    - <font size="4"><span style="color: black">Unstable hemodynamics during hemodialysis with normal BCM </span></font>
+
+### **Infection**
+```{r}
+renderDT({
+datatable(
+  df_inf, extensions = 'Buttons', options = list(
+    dom = 'Blfrtip',
+    buttons = c('copy', 'csv', 'excel', 'pdf', 'print'),
+    lengthMenu = list(c(10,25,50, -1), c(10,25,50,"All"))
+  ))
+})
+```
+
+### <span style="color:red">Action (Inf)</span>
+
+<h3><span style="color:red">**Infection Death**</span></h3>
+* <font size="5"><span style="color: black">Sepsis</span></font>
+    - Pneumonia: CAP, HAP
+    - PAOD with gangrene changes with infection, osteomyelitis
+    - Cholangitis, Ischemic colitis
+    - Fornier's gangrene over left perineum with septic shock
+    - Emphysematous pyelonephritis
+* <font size="5"><span style="color: black">Vascular access Infection</span></font>
+* <font size="5"><span style="color: black">Pyropericardim</span></font>
+* <font size="5"><span style="color: black">Periponitis</span></font>
+
+
+<h3><span style="color:blue"> **Infection Action**</span></h3>
+
+1. <font size="4"><span style="color: red">Prompt Accurate Diagnosis</span></font>
+2. <font size="4"><span style="color: red">Septic shock golden chain</span></font>
+3. <font size="4"><span style="color: red">Multi-discipline cooperation</span></font>
+4. <font size="4"><span style="color: red">Surviving Sepsis Campaign</span></font>
+5. <font size="4">SurvingSepsis Campaign<span style="color: red">![SSC]{"https://journals.lww.com/ccmjournal/fulltext/2021/11000/surviving_sepsis_campaign__international.21.aspx"}</span></font>
+6. <font size="4">Update in Sepsis 2023<span style="color: red">![SSC]{"https://www.youtube.com/watch?v=paRh-MwiYyo"}</span></font>
+  
+### **GI bleeding**
+```{r}
+renderDT({
+datatable(
+  df_bleeding, extensions = 'Buttons', options = list(
+    dom = 'Blfrtip',
+    buttons = c('copy', 'csv', 'excel', 'pdf', 'print'),
+    lengthMenu = list(c(10,25,50, -1), c(10,25,50,"All"))
+  ))
+})
+```
+
+### <span style="color:red">Action (GI)</span>
+
+<h3><span style="color:red">**GI Related Death**</span></h3>
+* <font size="5"><span style="color: black">GI Bleeding</span></font>
+    - Gastric ucler or Duodenal ulcer with UGI bleeding
+    - Angiodysplasia
+* <font size="5"><span style="color: black"> Infection</span></font>
+    - Biliary Tract Infection with septic shock
+    - Diverticulitits
+* <font size="5"><span style="color: black">Liver Cirrhosis</span></font>
+* <font size="5"><span style="color: black">Primary/SecondaryHepatoma</span></font>
+
+
+<h3><span style="color:blue"> **GI Related Death Action**</span></h3>
+
+1. <font size="4"><span style="color: red">Prompted diagnosis and endoscopic therapy</span></font>
+2. <font size="4"><span style="color: red">Caveat about hyperkalemia in GI bleeding</span></font>
+3. <font size="4"><span style="color: red">Medications reviews: aspirin, heparin, antiplatelet etc</span></font>
+4. <font size="4"><span style="color: red">Multi-discipline cooperation</span></font>
+5. <font size="4">Risk of Gastrointestinal Bleeding in Patients with End-Stage Renal Disease: The Link between Gut, Heart, and Kidneys <br>
+<span style="color: red">![Gastroenterology Research and Practice ]{"https://www.hindawi.com/journals/grp/2023/9986157/"}</span></font>
+- <font size="4"><span style="color: red">![SSC]{"https://www.youtube.com/watch?v=paRh-MwiYyo"}</span></font>
+
+### **Neurology** 
+```{r}
+renderDT({
+datatable(
+  df_neuro, extensions = 'Buttons', options = list(
+    dom = 'Blfrtip',
+    buttons = c('copy', 'csv', 'excel', 'pdf', 'print'),
+    lengthMenu = list(c(10,25,50, -1), c(10,25,50,"All"))
+  ))
+})
+```
+
+### <span style="color:red">Action (Neuro)</span>
+
+<h4><span style="color:red">**Neurology Related Death**</span></h3>
+* <span style="color: black">ICH</span>
+    - ICH ruptures to ventricles, **ICH 15%**
+    - Traumatic ICH
+* <span style="color: black">Ischemic Stroke **85%**</span>
+    - Repeated ischemic strokes with sequelae
+* <span style="color: black">Blood pressure profile</span>
+* <span style="color: black">Abnormal iPTH metabolism</span>
+
+<h4><span style="color:blue"> **Neuro Related Death Action**</span></h3>
+1. <font size="3"><span style="color: black">Blood pressure **130/80mmHg** and sugar **140~180mg/dl** control</span></font>
+2. <font size="3"><span style="color: black">**Pioglitazone** and **GLP-1 RA** or SGLT2i</span></font>
+3. <font size="3"><span style="color: black">iPTH control</span></font>
+3. <font size="3">Frontiers in Neurology<br>
+<span style="color: red">![Risk factors for intracerebral hemorrhage in patients undergoing maintenance hemodialysis ]<br>{"https://www.frontiersin.org/articles/10.3389/fneur.2023.1111865/full"}</span></font>
+
+### **Malignancy**
+```{r}
+renderDT({
+datatable(
+  df_malign, extensions = 'Buttons', options = list(
+    dom = 'Blfrtip',
+    buttons = c('copy', 'csv', 'excel', 'pdf', 'print'),
+    lengthMenu = list(c(10,25,50, -1), c(10,25,50,"All"))
+  ))
+})
+```
+
+### <span style="color:red">Action I. (Malign)</span>
+
+<h3><span style="color:red">**Malignancy Related Death**</span></h3>
+* <font size="5"><span style="color: black">Cancer</span></font>
+    - Lung, Colon, Pancreas carcinoma
+    - Gastric ca, HCC, 
+    - Tongue ca, Thyroid ca
+
+<h3><span style="color:blue"> **Malignancy Related Death Action**</span></h3>
+* <font size="3"><span style="color: black">Caveats on delayed symptomatic presentaton</span></font>
+* <font size="3"><span style="color: black">Unclear utility of tumor markers: Ca-125, PSA</span></font>
+* <font size="3"><span style="color: black">Imaging dilemmas</span></font><br>
+      - Judicious use of low or iso-osmolar constrast medium<br>
+      - Avoiding nephrotoxic drugs<br>
+      - Prehydration<br>
+      - N-acetylcysteine or sodium bicarbonate <br>
+      - Subsequent timing of dialysis is unimportant
+      
+### <span style="color:red">Action II. (Malign)</span>
+* <font size="4"><span style="color: black">Imaging dilemmas</span></font><br>
+    * <font size="3"><span style="color: red">Gadolinium less than 0.2mmol/kg: no adverse effects</span></font>
+    * <font size="3"><span style="color: red">Gadolinium greater than o.3mmol/kg should be avoided</span></font>
+    * <font size="3"><span style="color: red">Retention of gadolinium prompting to fake subarachnoid enhancement</span></font><br>
+    
+* <font size="4"><span style="color: black">Chemotherapy</span></font><br>
+    * Patients of ESRD with cancer increased as the advances of dialysis therapy and increased life span. <br> Clinical data on chemotherapy  among ESRD patients are sparse. 
+    * ![cancerNetwork]{""https://www.cancernetwork.com/view/cancer-management-patients-end-stage-renal-disease}
+    
+
+### **Unknown**
+```{r}
+renderDT({
+datatable(
+  df_unknown, extensions = 'Buttons', editable = TRUE,
+  options = list(
+    dom = 'Blfrtip',
+    buttons = c('copy', 'csv', 'excel', 'pdf', 'print'),
+    lengthMenu = list(c(10,25,50, -1), c(10,25,50,"All"))
+  ))
+})
+```
+
+### <span style="color:red">Action (Unknown)</span>
+
+<h3><span style="color:red">**Unknown Death**</span></h3>
+* <font size="5"><span style="color: black">OHCA at home</span></font>
+    - Repeated strokes
+    - GI bleeding
+    - Trauma with head injury
+    - Malignancy: Tongue ca, HCC
+* <font size="5"><span style="color: black">Withdraw from Dialysis</span></font>
+* <font size="5"><span style="color: black">Unknown</span></font>
+
+# <font size=4><span style="color: yellow">**Summary**</span></font>
+
+* <font size=5><span style="color: black">ESRD patients definite have higher mortality rate than general population, because of old age with multiple comorbidities and complications. Age:60~74(mortality rate: 12.5/100pt_year vs 12/1000pt_yr)</span></font>
+
+* <font size=5><span style="color: red">Cardiovascular disease and infection are the most common culprits- highlight those high risk patients and prompt action according to updated guidelines are critical important to prevent fatalities</span></font>
+
+* <font size=5><span style="color: black">Diabetic patients with PAOD should received more holistic and expertise care by Plastic Surgeon once gangrene developed</span></font>
+
+* <font size=5><span style="color: blue">(1) A Line channel has been setup to facilitate early and effective communication among Cardiologists and Nephrologist for ACS and PAOD early referral and management <br>(2) Set tier with CGMH Plastic Surgeon Team for PAOD with gangrene changes management </span></font>
+
+* <font size=5><span style="color: red">Infection management especially septic shock should align with the SurvivingSepsisCompaign guidelines</span></font>
+
+* <font size=5><span style="color: black">Guidelines for ESRD with malignancy are limited, currently following Oncology guidelines only and dialysis therapy as supportive management</span></font>
+
+* <font size=5><span style="color: blue">For GI bleeding, early endoscopic therapy and high doses PPI, caveats on hyperkalemia and stopping anticoagulants during dialysis<br>Survey any valvular heart disease</span></font>
+
+* <font size=5><span style="color: blue">Blood pressure control and keeping dry weight as possible and normalized iPTH for ICH prevention, caveats on stopping anticoagulants during dialysis and fluctuating hemodynamic status</span></font>
+
+* <font size=5><span style="color: blue">Integrating FERS KPIs data module information to set up our own prediction module on hospitalization and mortality, ploughing the road for improvement by highlighting patients at risk for immediate attention and management ! </span></font>
+
+* <font size=5><span style="color: blue">FMCT-Mortality Outcome Study(2024)<br>
+<span style="color: red">![FMCT Hospitalization and Mortality (2024)]<br>{"https://app.powerbi.com/groups/9c45f515-6ac9-43ee-8ca5-83767d060331/list?experience=power-bi"}</span></font>

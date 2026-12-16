@@ -1,0 +1,176 @@
+﻿Year,Name,Count,Year_count,CV,ACS,PAOD,Infection,GIB,Malignancy,Neuro,DNR,Unknown ,CauseOfDeath,Remarks,Birthday,Sex,VA,CAD,CVD,Malignant,Liver,Diabetes
+2019,吳明智,1,1,0,0,0,0,0,1,0,0,1,Unknown,1.Tongue Cancer/2.Unknown at home,7/25/1967,Male,AVF,No,No,Yes,No,Yes
+2019,簡王玉梅,1,2,0,0,0,0,0,1,0,0,1,Malignancy,1.HCC rupture(OHCA),3/3/1942,Female,AVG,No,No,No,No,Yes
+2019,彭天賜,1,3,0,0,0,1,0,1,0,1,0,Infection,1.Pancreatic head ca with obstructive jaundice/2.Cholangitis,11/11/1943,Male,AVF,null,null,null,null,null
+2019,呂蕭雪,1,4,0,0,0,1,0,1,0,0,0,Infection,1.Emphysematous pyelonephritis/2.Colon ca,12/11/1933,Female,AVF,No,No,No,No,No
+2019,王陽蘭妹,1,5,0,0,0,0,0,1,0,0,0,Malignancy,1.Gastric cancer,10/26/1947,Female,AVG,No,No,Yes,No,Yes
+2019,陳盧葡萄,1,6,0,0,0,0,0,1,0,0,0,Malignancy,1.Colon ca R/O Lung metastasis,8/13/1938,Female,AVF,No,No,No,No,Yes
+2019,陳金火,1,7,0,0,0,0,0,0,0,1,1,Unknown,"1.OHCA with CPCR, AAD",12/10/1948,Male,AVF,No,No,No,No,Yes
+2019,曾華香,1,8,0,0,0,0,0,0,1,0,1,Neuro,1.Multiple episodes of CVA attacks/2.At home(CVA),1/2/1943,Female,AVF,No,No,No,No,No
+2019,石教盛,1,9,0,0,0,0,0,0,1,0,1,Neuro,1.Old CVA with left side weakness /2.Unknown,8/5/1939,Male,AVG,No,No,No,No,Yes
+2019,廖林梅蘭,1,10,0,1,0,0,0,0,0,0,1,ACS,1.OHCA,2/1/1945,Female,AVG,No,No,No,No,Yes
+2019,陳施荔芝,1,11,0,1,0,0,0,0,0,1,0,ACS,1.DCM with CHF R/O CAD,6/16/1931,Female,AVG,No,No,No,No,No
+2019,黃陳念慈,1,12,0,0,0,0,0,0,1,0,0,Neuro,1.ICH rupture into ventricles,2/19/1985,Female,AVF,No,No,No,No,Yes
+2019,斯張玉珍,1,13,0,0,0,0,0,0,1,0,0,Neuro,1.Left putamen hemorrhage with midline shift,3/20/1941,Female,AVG,No,No,No,No,No
+2019,張正雄,1,14,0,0,0,1,0,0,0,0,0,Infection,1.Ischemic colitis R/O Peritonitis,2/13/1959,Male,AVG,No,No,No,No,No
+2019,陳進國,1,15,0,0,0,1,0,0,0,0,0,Infection,1.Pneumonia with spsis,4/20/1960,Male,AVF,No,No,No,No,No
+2019,劉方惜,1,16,0,0,0,1,0,0,0,0,0,Infection,1.Fornier's gangrene over left perineum with septic shock,5/19/1940,Female,AVF,No,No,No,No,Yes
+2019,邱阿曲,1,17,0,1,0,0,0,0,0,0,0,ACS,1.CAD:(ChengHsin for PCI)expired,2/1/1945,Male,CVC,No,No,No,No,No
+2019,朱陳龍通,1,18,0,1,0,0,0,0,0,0,0,ACS,1.CAD after PTCA:HsinKwon Hosp,12/6/1931,Male,AVF,No,No,No,No,Yes
+2019,劉照良,1,19,0,0,0,0,0,0,0,0,0,Unknown,1.R/O CAD/2.No record,3/20/1929,Male,AVF,No,No,No,No,No
+2020,黃貴昌,1,1,0,0,0,1,0,1,0,0,0,Infection,1.Sepsis with thromboctopenia/2.Gastric ca,1/12/1949,Male,CVC,No,No,No,No,Yes
+2020,周慶新,1,2,0,0,0,1,0,1,0,0,0,Infection,1.Septic shock with respiratory failure/2 Urinary bladder ca,11/12/1934,Male,AVF,No,No,No,No,No
+2020,范玉蘭,1,3,0,0,0,0,0,0,0,1,1,Unknown,1.Withrraw from HD,8/18/1935,Female,CVC,No,No,No,No,No
+2020,陳錦昌,1,4,0,0,0,0,0,0,1,0,1,Neuro,1.Head injury/2.OHCA at home,10/1/1953,Male,CVC,No,No,No,No,Yes
+2020,黃宋格,1,5,0,0,0,0,0,0,0,0,1,Unknown,2.Unknown,10/11/1934,Female,AVG,No,No,No,No,Yes
+2020,許廖玉專,1,6,0,0,0,0,0,0,0,0,1,Unknown,1.OHCA: Home,1/2/1930,Female,AVF,No,No,No,No,No
+2020,林金火,1,7,0,0,0,1,1,0,0,1,0,Infection/BTI,1.BTI with sepsis,11/18/1935,Male,AVF,No,No,No,No,Yes
+2020,周春,1,8,0,0,1,1,0,0,0,1,0,Infection,1.Right foot digits gangrene with infection/Bilateral legs,3/12/1931,Female,CVC,No,No,No,No,No
+2020,魏呂秋桂,1,9,0,0,1,1,0,0,0,1,0,Infection,1.Left leg PAOD; bed-sores/2.Sepsis,1/13/1932,Female,AVF,No,No,No,No,No
+2020,林寶猜,1,10,0,0,0,1,0,0,0,1,0,Infection,1.Sepsis,3/21/1941,Female,CVC,No,No,No,No,No
+2020,鍾劉芬芳,1,11,0,0,0,1,0,0,0,1,0,Infection,1.Sepsis from Klebsiellae pneumoniae,3/28/1943,Female,AVF,No,No,No,No,Yes
+2020,李春梅,1,12,0,1,0,0,0,0,0,1,0,ACS,1.ACS,7/16/1940,Female,CVC,No,No,No,No,Yes
+2020,顏國生,1,13,0,1,0,0,0,0,0,1,0,ACS,1.Endocarditis with vegatation,10/2/1948,Male,CVC,No,No,No,No,Yes
+2020,黃月美,1,14,0,0,0,0,0,0,1,0,0,Neuro,1.ICH ruptures into ventricles,6/27/1937,Female,AVF,No,No,No,No,Yes
+2020,曾建華,1,15,0,0,0,0,0,0,1,0,0,Neuro,1.ICH ruptures into ventricles,9/15/1961,Male,CVC,No,No,No,No,No
+2020,雷劉有妹,1,16,0,0,0,0,0,0,1,0,0,Neuro,1.Traumatic left frontal-parietal ICH,10/4/1938,Female,AVG,No,No,No,No,Yes
+2020,楊陳貴,1,17,0,0,0,0,1,0,0,0,0,GIB,1.GU bleeding/2.OHCA at home,4/19/1944,Female,CVC,No,No,No,No,Yes
+2020,呂江鳳招,1,18,0,0,1,1,0,0,0,0,0,Infection,1.Ostomyelitis and sepsis/2.PAOD,7/23/1955,Female,AVF,No,No,No,No,Yes
+2020,呂學敏,1,19,0,0,1,1,0,0,0,0,0,Infection,1.Left foot gangrene with ostomyelitis/2.PAOD,5/16/1941,Male,AVF,No,No,No,No,Yes
+2020,黃裕乾,1,20,0,1,0,0,0,0,0,0,0,ACS,1.ACS: 804,4/2/1947,Male,AVG,No,No,No,No,No
+2020,王建田,1,21,0,1,0,0,0,0,0,0,0,ACS,"1.ACS, OHCA",12/12/1955,Male,AVF,No,No,No,No,Yes
+2020,施權峻,1,22,0,1,0,0,0,0,0,0,0,ACS,1.NSTEMI,3/21/1956,Male,CVC,No,No,No,No,Yes
+2020,石德勝,1,23,0,1,0,0,0,0,0,0,0,ACS,1.NSTEMI: CGMH,3/23/1939,Male,AVF,No,No,No,No,No
+2020,林哲慶,1,24,0,1,0,0,0,0,0,0,0,ACS,1.ACS; CGMH,4/15/1957,Male,AVG,Yes,No,No,No,Yes
+2020,李春,1,25,0,1,0,0,0,0,0,0,0,ACS,1.ACS,7/6/1940,Female,CVC,No,No,No,No,Yes
+2020,劉秀蘭,1,26,0,1,0,0,0,0,0,0,0,ACS,1.STEMI,1/17/1949,Female,CVC,Yes,No,Yes,No,Yes
+2021,徐簡碧,1,1,0,0,0,0,1,1,0,0,0,Malignancy,1.Liver cirrhosis/2. Colon ca with liver metastasis,7/22/1934,Female,AVG,No,No,No,No,No
+2021,楊洪秀,1,2,0,0,0,0,1,0,0,0,1,GIB,1.GI bleeding/2.OHCA at home,7/21/1942,Female,AVG,No,No,No,No,Yes
+2021,陳文章,1,3,0,1,0,0,0,0,0,0,1,ACS,1.CAD/2.OHCA at home,2/10/1939,Male,AVF,No,No,No,No,Yes
+2021,潘連女,1,4,0,0,0,0,0,0,1,1,0,Neuro,1.Right hemisphere ischemic stroke with seizures,8/14/1932,Female,CVC,No,No,No,No,No
+2021,蕭振源,1,5,0,0,1,1,0,0,0,1,0,Infection,1.Bilater feet gangrenes/2.Pneumonia,6/18/1948,Male,AVF,No,No,No,No,No
+2021,鄧仁双,1,6,0,0,0,1,0,0,0,1,0,Infection,1.Ckhoking with pneumonia,10/15/1940,Male,AVF,null,null,null,null,null
+2021,陳聰隆,1,7,0,0,0,1,0,0,0,1,0,Infection,1.RUL pneumonia with VT,3/3/1951,Male,AVG,No,No,No,No,No
+2021,黃簡蘭桂,1,8,0,0,0,0,1,0,1,0,0,Neuro/GIB,1.Acute infarction at right parieto-occipital lobe/GI bleeding,4/20/1936,Female,AVG,No,No,No,No,No
+2021,蘇翁桃,1,9,0,0,0,0,0,0,1,0,0,Neuro,1.Left large anterior cerebral artery infarction ,11/9/1945,Female,CVC,No,No,No,No,Yes
+2021,許紅吉,1,10,0,0,0,0,0,0,1,0,0,Neuro,"1.Acute left MCA large infarction with right hemiplegia, suspect post-stroke seizure",8/27/1938,Female,AVF,No,No,No,No,Yes
+2021,王天來,1,11,0,0,0,0,0,0,1,0,0,Neuro,1.CVA,12/8/1963,Male,AVF,No,No,No,No,Yes
+2021,蕭明珠,1,12,0,0,0,0,0,0,1,0,0,Neuro,1.Right traumatic frontal subdural hemorrhage,8/2/1935,Female,AVF,No,No,No,No,No
+2021,楊宏國,1,13,0,0,0,0,0,0,1,0,0,Neuro,1.Intracerebral hemorrhage in hemisphere (nontraumatic); left side,2/8/1957,Male,AVF,No,No,No,No,Yes
+2021,葉雙發,1,14,0,1,0,0,1,0,0,0,0,ACS,1.CAD NSTEMI/2.Acute hepatitis,4/6/1952,Male,AVF,No,No,No,No,Yes
+2021,徐肇喜,1,15,0,0,1,1,0,0,0,0,0,Infection,1.Bilater feet gangrenes with sepsis,9/16/1950,Male,AVF,No,No,No,No,Yes
+2021,許永祥,1,16,0,0,0,1,0,0,0,0,0,Infection,1.Choking with respiratory failure,5/4/1931,Male,AVF,No,No,No,No,No
+2021,田陳金花,1,17,0,0,0,1,0,0,0,0,0,Infection,1.Cellulitis over limbs with sepsis,9/2/1926,Female,AVG,No,No,No,No,Yes
+2021,陳清祥,1,18,0,0,0,1,0,0,0,0,0,Infection,"1.Frequent VT R/O CAD, cardiogenic shock",2/2/1947,Male,AVG,No,No,No,No,No
+2021,林玫汐,1,19,0,0,0,1,0,0,0,0,0,Infection,"1.Septic arthritis, rt knee platella communated fx",5/31/1957,Female,AVF,No,No,No,No,No
+2021,李林寶琴,1,20,0,1,0,0,0,0,0,0,0,ACS,1.CAD(TVD) pulseless VT,11/12/1941,Female,CVC,Yes,No,No,No,No
+2021,呂文昌,1,21,0,1,0,0,0,0,0,0,0,ACS,1.R/O CAD/2.OHCA at home,9/1/1947,Male,AVF,No,No,No,No,Yes
+2021,林碧山,1,22,0,1,0,0,0,0,0,0,0,ACS,"1.NSTEMI, CHF, APE",7/24/1957,Male,AVG,No,No,No,No,Yes
+2022,游萬水,1,1,0,0,0,1,0,1,0,0,0,Infection,1.TCC with hydronephroseis/2. CVC with sepsis,2/29/1940,Male,CVC,No,No,Yes,No,Yes
+2022,陳王碧蓮,1,2,0,0,0,0,0,1,0,0,0,Malignancy,1.Pancreatic head ca,2/12/1937,Female,AVF,No,No,No,No,Yes
+2022,曾閩逸,1,3,0,0,0,0,0,1,0,0,0,Malignancy,1.Lung ca at TYGH,7/13/1955,Male,AVG,No,No,No,No,No
+2022,吳廣雄,1,4,0,0,0,1,0,0,0,0,1,Infection,1.Pleurisy: TSGH/2.Unknown,5/1/1941,Male,AVF,No,No,No,No,No
+2022,蔡文福,1,5,0,0,0,0,0,0,0,0,1,Unknown,"1.Unknown, no record",5/23/1937,Male,AVF,No,No,No,No,No
+2022,李文祐,1,6,0,0,0,0,0,0,0,0,1,Unknown,1. OHCA,11/4/1940,Male,AVF,Yes,No,No,No,No
+2022,徐金花,1,7,0,0,0,1,1,0,0,1,0,Infection,1.HAP with spsis/2.Diverticulitis,6/4/1954,Female,AVF,No,No,No,No,No
+2022,朱豆,1,8,0,0,0,0,1,0,0,1,0,GIB,1.DU with bleeding with hypovolemic shock,8/7/1941,Female,CVC,No,No,No,No,No
+2022,鄭榮泉,1,9,0,0,0,0,1,0,0,1,0,GIB,1.Angiodysplasia with GI bleeding prompting to lethal hyperkalemia,12/5/1946,Male,AVF,No,No,No,No,No
+2022,謝麗珠,1,10,0,0,1,1,0,0,0,1,0,Infection,1.PAOD/2.Sepsis,3/2/1945,Female,CVC,Yes,No,No,No,Yes
+2022,陳世昌,1,11,0,0,0,1,0,0,0,1,0,Infection,1.Peritonitis with sepsis,4/16/1958,Male,AVG,No,No,No,No,Yes
+2022,邱東煌,1,12,0,1,0,0,0,0,0,1,0,ACS,1.Sudden cardiac arrest,1/7/1962,Male,AVF,No,No,No,No,Yes
+2022,何婍瑛,1,13,0,0,0,0,1,0,0,0,0,GIB,"1.GI bleeding at CGMH, expired",12/1/1944,Female,AVF,No,No,No,No,Yes
+2022,蔡天順,1,14,0,0,0,0,1,0,0,0,0,GIB,"1.GI bleeding, IHCA at ER",10/15/1939,Male,CVC,No,No,No,No,No
+2022,邱麗份,1,15,0,0,1,1,0,0,0,0,0,Infection,1.PAOD/2.DM foot with gangrene & infection,2/1/1955,Female,AVG,No,No,No,No,Yes
+2022,王蔡香蘭,1,16,0,1,0,1,0,0,0,0,0,ACS,1.ACS: IHCA in 2 hrs/2. Sepsis,2/22/1954,Female,AVF,Yes,No,No,No,Yes
+2022,沈游雲娥,1,17,0,1,0,1,0,0,0,0,0,ACS,1.CAD: MSGH/2.Pneumonia,6/25/1947,Female,AVG,No,No,No,No,No
+2022,陳李翠卿,1,18,0,0,0,1,0,0,0,0,0,Infection,1.Bilateral pneumonia on ET &MV,2/5/1936,Female,CVC,No,No,No,No,No
+2022,張越甯,1,19,0,0,0,1,0,0,0,0,0,Infection,1.AVG infection with sepsis,1/15/1961,Female,AVG,No,No,No,No,No
+2022,陳德勝,1,20,0,0,0,1,0,0,0,0,0,Infection,"1.CoVid-19 infection, TYGH",1/18/1957,Male,CVC,No,No,No,Yes,Yes
+2022,林古月嬌,1,21,0,0,0,1,0,0,0,0,0,Infection,"1.Cholangitis, pancreaitis, GIB: CGMH",12/20/1935,Female,AVG,No,No,No,No,Yes
+2022,郭正宗,1,22,0,1,1,0,0,0,0,0,0,ACS,1.OHCA at home/2.Diabetic foot,3/18/1960,Male,AVF,No,No,No,No,Yes
+2022,邱文龍,1,23,0,1,0,0,0,0,0,0,0,ACS,1.NSTEMI with discontinuation of taking dual platelets,6/1/1945,Male,CVC,No,No,No,No,Yes
+2022,邱美玲,1,24,0,1,0,0,0,0,0,0,0,ACS,1.ACS expired at CGMH,3/6/1964,Female,AVF,No,No,No,No,No
+2022,林楊阿梅,1,25,0,1,0,0,0,0,0,0,0,ACS,1.VF during HD,8/20/1937,Female,CVC,Yes,No,No,No,Yes
+2023,邱志吉,1,1,0,0,0,0,0,1,0,0,0,Malignancy,1.Thyroid ca with metastasis,1/6/1955,Male,AVF,No,No,No,No,No
+2023,許楊蘭,1,2,0,0,0,0,0,0,0,0,1,Unknown,1. OHCA,2/12/1937,Female,AVF,No,No,No,No,No
+2023,林培金,1,3,0,0,0,0,0,0,0,0,1,Unknown,1. OHCA,3/13/1967,Male,CVC,No,No,No,Yes,Yes
+2023,鄭陳寶秀,1,4,0,0,0,1,0,0,0,1,0,Infection,1.CoVid-19 with pneumonia,8/6/1939,Female,CVC,No,No,No,No,Yes
+2023,黃淑玲,1,5,0,0,0,0,0,0,1,0,0,Neuro,1.ICH rupture into ventricles,7/14/1960,Female,AVF,No,No,No,No,Yes
+2023,李加添,1,6,0,0,1,1,0,0,0,0,0,Infection,1.PAOD/2.Diabetic foot with gangrene & cellulitis: CGMH,10/23/1951,Male,AVG,No,No,No,No,No
+2023,呂簡寶桂,1,7,0,1,0,1,0,0,0,0,0,ACS,1.ICHA/2.Diabetic foot with gangrene,10/6/1948,Female,AVF,No,No,No,No,Yes
+2023,王品森,1,8,0,0,0,1,0,0,0,0,0,Infection,1.Pyropericardium with sepsis,1/13/1979,Male,AVF,No,No,No,No,No
+2023,林家旺,1,9,0,0,0,1,0,0,0,0,0,Infection,1.BTI with cholangitis & sepsis,8/8/1965,Male,CVC,No,No,No,No,Yes
+2023,林火仙,1,10,0,1,1,0,0,0,0,0,0,ACS,1.OHCA/2.PAOD,1/3/1949,Female,CVC,No,No,No,No,Yes
+2023,莊文章,1,11,0,1,0,0,0,0,0,0,0,ACS,1.Severe AS with APE,5/12/1953,Male,AVG,No,No,No,No,No
+2023,彭光明,1,12,0,1,0,0,0,0,0,0,0,ACS,1.OHCA,8/18/1968,Male,AVF,No,No,No,Yes,Yes
+2023,蔡文龍,1,13,0,0,0,0,0,0,0,0,1,Unknown,1. OHCA,7/15/1967,Male,AVF,No,Yes,No,No,Yes
+2023,楊六合,1,14,0,1,1,1,0,0,0,0,0,Infection,"1.PAOD with sepsis, 2. CAD with stenting 2012",11/28/1951,Male,AVF,No,Yes,No,No,Yes
+2023,洪博夫,1,15,0,0,0,1,1,0,0,0,0,Infection,1. VA infection sepsis; aspiration pneumonia; 2.UGI bleeding,1/1/1944,Male,AVG,No,Yes,No,No,Yes
+2023,李陳玉英,1,16,0,0,0,0,0,0,0,0,1,Unknown,1. OHCA,9/25/1944,Female,AVF,No,Yes,No,No,No
+2023,郭沈秀雲,1,17,0,0,0,1,1,0,0,0,0,Infection,1. Hickman infection with septic shock; UGI bleeding,2/26/1936,Female,AVG,No,No,No,No,Yes
+2023,陳明輝,1,18,0,0,0,0,1,0,0,0,0,GIB/Ischemic bowel,1. Ischemic bowel/UGI bleeding,6/30/1956,Male,AVF,No,Yes,No,No,No
+2023,馬慧珍,1,19,0,1,0,0,0,0,0,0,0,ACS,1. CAD with unstable angina,2/20/1975,Female,AVF,No,Yes,No,No,No
+2023,李錦濤,1,20,0,0,0,1,0,0,0,0,0,Infection,1. RLL pneumonitis; 2. Acute colitis with hypovolemic shock,8/1/1952,Male,AVF,No,Yes,No,No,Yes
+2023,黃雲婷,1,21,0,1,1,0,0,0,0,0,0,ACS,1. NSTEMI with sudden cardiac death ; 2. PAOD,5/6/1966,Female,AVG,No,Yes,No,No,Yes
+2023,陳良雄,1,22,0,0,0,1,0,0,1,0,0,Infection,1. OSSA bacteremia with septic emboli,5/1/1942,Male,Graft,No,No,No,No,Yes
+2023,黃榮堂,1,23,0,0,0,1,0,0,0,0,0,Infection,1. Pneumonia with sepsis & resp. failure,1/2/1941,Male,Graft,No,Yes,No,No,Yes
+2023,曹饒榮彩,1,24,0,0,0,0,0,0,1,0,0,Neuro,1. Brainstem hemorrhage,1/9/1955,Female,AVF,No,Yes,No,No,Yes
+2023,葉林素蘭,1,25,0,1,0,0,0,0,0,0,0,ACS,1. CAD/TVD with recent MI s/p POBAS,3/15/1950,Female,AVG,No,Yes,No,No,Yes
+2023,黃美,1,26,0,0,0,1,0,0,0,0,0,Infection,"1. Pneumonia, LLL",12/24/1938,Female,AVG,No,Yes,No,No,No
+2023,楊美華,1,27,0,0,0,0,0,0,1,0,0,Neuro,1. Massive ICH,10/18/1958,Female,AVG,No,Yes,No,No,Yes
+2023,鄭許月嬌,1,28,0,0,0,0,0,0,1,0,0,Neuro,1. Acute ICH at bilateral frontal lobes,11/5/1939,Female,AVF,No,Yes,No,No,No
+2024,林天扶,1,1,0,0,0,1,0,0,0,0,0,Infection,"1.Septic shock from cholangitis with GNB bacteremia, CAD(CABG)",11/15/1948,Male,AVF,No,Yes,No,No,No
+2024,邱游梅,1,2,0,0,0,0,0,0,1,0,0,Neuro,1.Acute ICH at left basal ganglia with ruptured into ventricles with hydrocephalus,2/1/1946,Female,AVG,No,Yes,No,No,No
+2024,鄭正德,1,3,0,0,1,1,0,0,0,0,0,PAOD/Infection,"1.Sepsis from PAOD with grangrene and infection, CAD(TVD, Af)",11/1/1949,Male,Catheter,No,Yes,No,No,Yes
+2024,趙黃秀珍,1,4,0,1,0,0,0,0,0,0,0,ACS,1.CAD(TVD); IHCA from Vf; old ICH; refused PCI,1/6/1954,Female,AVF,No,Yes,No,No,Yes
+2024,游寶珠2,1,5,0,0,0,0,0,0,1,0,0,Neuro,1.Falling with Acute SDH at left F-T-P region with mid line shift to right.,1/22/1967,Female,AVF,No,No,No,No,Yes
+2024,呂清山,1,6,0,0,0,0,0,0,1,0,0,Neuro,1.SAH at right F-T sulci; 1.3 cm ICH at right frotal lobe,11/4/1956,Male,AVF,No,No,No,No,Yes
+2024,呂芳雄,1,7,0,0,0,0,0,0,1,0,0,Neuro,1.Left thalamic hemorrhage with rupture into ventricles,1/18/1944,Male,AVF,No,No,No,No,Yes
+2024,林燈壽,1,8,1,0,0,0,0,0,0,0,0,Heart failure/Hyperkalemia,1. Heart failure with hyperkalemia refused aggessive treatment,2/11/1956,Male,AVG,Yes,No,No,No,No
+2024,石徐保秀,1,9,0,0,1,1,0,0,0,0,0,Infection,1. MRSA bacteremia from either diabetic foot or catheter related infection,11/8/1982,Female,CVC,No,No,No,No,Yes
+2024,陳許美玉,1,10,1,0,0,1,0,0,0,0,0,Severe mitral Stenosis,"1. Sever mitral stenosis with refractory pulmonary edema, 2. Pneumonia",1/10/1943,Female,AVF,No,No,No,No,No
+2024,蕭金傳,1,11,0,0,0,1,0,1,0,1,0,Infection/Malignancy,1. Right renal cell ca with metastasis and cachexia 2. Pancytopenia with pneumonia,3/2/1943,Male,AVF,No,No,No,No,No
+2024,邱簡阿秋,1,12,0,1,0,0,0,0,0,0,0,ACS,1. NSTEMI with cardiogenic shock 2. Af with RVR 3. Hypercapnia,7/18/1940,Female,AVF,No,No,No,No,Yes
+2024,孫桂英,1,13,0,0,0,0,0,0,0,0,1,OHCA,1. DM with PAOD and osteomyelitis 2. Unknown,7/2/1960,Female,AVF,Yes,No,No,No,Yes
+2024,黃玉娥,1,14,0,0,0,1,0,0,0,0,0,Infection,1. CoVid-19 pneumonia with E coli bacteremia 2. Pressure sore,8/21/1930,Female,AVF,No,No,No,No,No
+2024,何秀雀,1,15,0,0,0,0,0,0,0,0,1,Unknown,1. IHCA 2. Rheumatoid arthritis 3. HTN,6/20/1963,Female,AVF,No,No,No,No,No
+2024,葉佐乾,1,16,0,0,0,0,0,1,0,0,0,Malignancy,1. Lung ca with brain/bone metastasis 2. Colon ca 3. Tophacesous gouty arthritis,9/25/1953,Male,AVF,No,No,Yes,No,No
+2024,龔陳美昭,1,17,0,0,0,0,0,0,1,0,0,Neuro,1. Massive ICH with IICP 2. HTN 3.DM,1/8/1951,Female,CVC,No,No,No,No,Yes
+2024,張森雄,1,18,0,0,0,1,0,0,0,0,0,Infection,1. DM with PAOD and infection 2. Thalassemia with refractory anemia ,2/10/1953,Male,AVF,No,No,No,No,Yes
+2024,張貽權,1,19,0,1,0,0,0,0,0,0,0,ACS,1. STEMI s/p CABG & repeated PCI 2. CAD(TVD),9/5/1967,Male,AVF,Yes,No,No,No,No
+2024,卓劉月,1,20,0,0,0,1,0,0,0,0,0,Infection,1. Intra-abdominal infection with septic shock (E coli) 2. R/O BTI,10/15/1927,Female,CVC,No,No,No,No,Yes
+2024,余進賢,1,21,0,0,0,0,0,1,0,0,0,Malignancy,1. Cholangiocarcinoma with liver segmental resection 2. Colon ca,1/14/1959,Male,AVF,No,No,Yes,No,Yes
+2024,余福龍,1,22,0,0,0,0,0,0,0,0,1,Unknown,1. Bronchiectasis R/O Septic shock,2/7/1952,Male,AVF,No,No,No,No,No
+2024,呂?,1,23,0,0,0,1,0,0,0,0,0,Infection,1. Lobar pneumonia with hypercapnioa respiratory failure on Bi-PAP support,7/20/1931,Female,CVC,No,No,Yes,No,Yes
+2024,陳月雲,1,24,0,0,0,0,0,0,1,0,0,Neuro,1. Acute infarction at left corona radiata 2. Bilateral pneumonia with respiratory failure,10/17/1939,Male,AVF,No,No,No,No,No
+2024,曾水繁,1,25,1,0,0,0,0,0,0,0,0,Heart failure/APE,1. CHF with APE 2. CAD,12/15/1941,Male,AVF,No,No,No,No,Yes
+2025,陳坤平,1,1,1,0,0,0,0,0,0,0,0,Hypovolemic shock,AVF rupture at home at night during sleeping/CAD(TVD),2/11/1951,Male,Graft,No,No,No,No,No
+2025,陳阿美,1,2,0,0,0,1,1,0,0,0,0,PPU after operation with infection-FEMH,After operation with infection at FEMH/DM/CAD/CHF,4/18/1955,Female,Graft,No,No,No,No,Yes
+2025,黃節惠,1,3,0,0,0,1,1,0,1,0,0,Pneumonia/CBD obstruction/Epilepsy,Acute Respiratroy failure/Repeated resistant convulsion,5/7/1943,Female,Catheter,No,No,No,No,Yes
+2025,錢琴妹,1,4,0,0,0,1,1,0,0,0,0,Ischemic bowel disease with septic shock-CGMH,HTN/Asthma,11/18/1956,Female,Fistula,Yes,No,No,No,No
+2025,古秀妹,1,5,0,1,0,1,0,0,0,0,0,STEMI and Infection-CGMH,DM/CAD(TVD),10/31/1960,Female,Fistula,Yes,No,No,No,Yes
+2025,林碧雄,1,6,0,1,0,0,0,0,0,0,0,NSTEMI,NSTEMI with VT/DM,12/21/1958,Male,Fistula,No,No,No,No,Yes
+2025,周志湘,1,7,1,0,0,1,0,0,0,0,0,Sta.auresus bacteremia R/O IE,Respiratory failure on MV,11/13/1956,Male,Fistula,No,No,No,No,No
+2025,林阿來,1,8,0,0,0,1,0,0,0,0,0,Pneumonia with left empyema from KP bacteremia,CAD/COPD with respiratoru failure on MV,7/9/1937,Male,Catheter,No,No,No,No,No
+2025,黃吳招英,1,9,0,0,0,1,0,0,0,0,0,Pneumonia ,DM with CAD s/p PCI/Af,1/3/1940,Female,Catheter,No,No,No,No,Yes
+2025,楊清松,1,10,0,0,0,0,0,0,0,0,1,OHCA,VHD s/p MVR/Malnutrition,1/1/1933,Male,Fistula,No,No,No,No,Yes
+2025,吳陳寶月,1,11,0,0,0,0,0,0,1,0,0,Acute ischemic stroke,Suspected NPC with bloody otorrhea,5/15/1949,Female,Catheter,No,No,No,No,Yes
+2025,林吳淑如,1,12,0,0,1,1,0,0,0,0,0,Right lower lung pneumonia,DM with PAOD with chrnonic diabetic foot gangrene,9/13/1956,Female,Catheter,No,No,No,No,Yes
+2025,陳森妹,1,13,0,0,0,0,0,1,0,0,0,Bladder cancer,Bladder cancer,11/28/1941,Female,Fistula,No,No,No,No,Yes
+2025,曾玉味,1,14,0,0,0,0,0,0,1,0,0,Traumatic SDH and withdraw from HD,Traumatic SDH and withdraw from HD/DM with repeated hypoglycemia,4/11/1947,Female,Fistula,No,No,Yes,No,No
+2025,邱郭紅棗,1,15,0,0,0,1,0,0,0,0,0,Penumonia/Home hospice care,Malnutrition after CoVid-19 infection,1/2/1946,Female,Catheter,No,No,No,No,Yes
+2025,潘阿美,1,16,0,0,0,1,0,1,0,0,0,RCC with liver metastasis/Septic shock with IHCA,RCC with liver metastasis/Septic shock with IHCA,11/15/1950,Female,Fistula,No,No,No,No,No
+2025,沈韻如,1,17,0,0,0,0,0,0,1,0,1,Suspected repeated CVA at home,Previous hemorrhagic cerebrovascular accident,11/30/1962,Female,Graft,No,Yes,No,No,No
+2026,李素勤,1,0,0,1,0,0,0,0,0,0,0,AMI with pulseless VT,Hepatitis B & C,2/20/1958,Female,Graft,Yes,Yes,No,,No
+2026,魏鋒明,1,0,0,0,0,1,0,0,0,0,0,Pneumonia with sepsis and DIC,DM ,8/27/1947,Male,Graft,No,Yes,No,,Yes
+2026,沈阿素,1,0,0,0,0,0,0,1,0,0,0,Cholangiocarcinoma,"Cholangiocarcinoma with liver, bone and spleen metastasis",11/22/1941,Female,Catheter,No,No,Yes,,No
+2026,康志堅,1,0,0,0,0,1,0,0,0,0,0,Pneumonia with massive right pleural effusion,HF with  fluid overload,7/22/1952,Male,Fistula,No,No,No,,No
+2026,劉馮秋子,1,0,0,0,0,1,0,0,0,0,0,Bed-ridden with multiple pressure sores with sepsis,"Pressure sores over both ankles, right hip",11/1/1943,Female,Catheter,No,Yes,No,,Yes
+2026,簡志正,1,0,0,0,0,1,0,0,0,0,0, Necrotizing fasciitis with sepsis,Bilateral buttock abscess,4/6/1969,Male,Fistula,No,Yes,No,,No
+2026,林吳阿珍,1,0,0,0,0,1,0,0,0,0,0,Hospital acquired pneumonia,Bed-ridden with aspiration,1/25/1937,Female,Catheter,No,Yes,No,,Yes
+2026,車學俊,1,0,0,0,0,1,0,0,0,0,0,Osteomyelitis with sepsis,Osteomyelitis of left  distal femur bone,11/11/1962,Male,Fistula,No,Yes,No,,Yes
+2026,柳楷書,1,0,0,0,0,0,0,1,0,0,0,T-colon adenocarcinoma with metastatis,Colon ca with liver multiple metastatasis and peritoneal seeding,10/8/1952,Male,Fistula,No,No,Yes,,Yes
+2026,王鴻湖,1,0,0,0,0,0,0,0,0,0,0,Pneumonia with Sta. hemolyticus bacteremia,NG feeding with cachexia,11/20/1952,Male,Catheter,No,No,No,,No
+2026,劉杰松,1,0,0,1,0,0,0,0,0,0,0,Sudden death after dialysis probable from ACS ,PAOD and previous ACS,2/23/1980,Male,Fistula,Yes,Yes,No,,Yes
+2026,歐秀蕙,1,0,0,0,0,1,0,0,0,0,0,Sudden death (Cholecystitis  with sepsis),Admitted to CGMH for Cholecystitis,9/6/1951,Female,Fistula,No,No,No,,Yes
+2026,吳邱玉桂,1,0,0,0,0,1,0,0,0,0,0,CoVid-19 infection with pneumonia and respiratory failure,Heart failure with LVEF 17%,10/21/1944,Female,Catheter,No,Yes,No,,No
